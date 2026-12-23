@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: SM Floorball
- * Plugin URI:  https://github.com/jarse32/Saisonmanager-Wordpress-Plugin
+ * Plugin URI:  https://github.com/akasche32/Saisonmanager-Wordpress-Plugin
  * Description: Zeigt Floorball-Spiele, Tabellen und Ligen aus der Saisonmanager-API via Shortcodes an. Inoffizielles Community-Projekt, nicht von Saisonmanager/FVD betrieben.
- * Version:     1.10.1
+ * Version:     1.10.2
  * Author:      Kasche
  * Text Domain: saisonmanager-floorball
  * License:     GPL-2.0-or-later
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'SMF_VERSION', '1.10.1' );
+define( 'SMF_VERSION', '1.10.2' );
 define( 'SMF_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SMF_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
@@ -41,7 +41,7 @@ require_once SMF_PLUGIN_DIR . 'vendor/plugin-update-checker/plugin-update-checke
 use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
 
 $smf_update_checker = PucFactory::buildUpdateChecker(
-    'https://github.com/jarse32/Saisonmanager-Wordpress-Plugin/',
+    'https://github.com/akasche32/Saisonmanager-Wordpress-Plugin/',
     __FILE__,
     'saisonmanager-floorball'
 );

@@ -36,7 +36,7 @@ Dieses Plugin wird nicht über das offizielle WordPress-Plugin-Verzeichnis
 vertrieben, lässt sich aber direkt von GitHub installieren und danach ganz
 normal über WordPress aktualisieren.
 
-1. Auf der [GitHub-Seite des Projekts](https://github.com/jarse32/Saisonmanager-Wordpress-Plugin)
+1. Auf der [GitHub-Seite des Projekts](https://github.com/akasche32/Saisonmanager-Wordpress-Plugin)
    auf **Code → Download ZIP** klicken.
 2. In WordPress: **Plugins → Installieren → Plugin hochladen**, die
    heruntergeladene ZIP-Datei auswählen, hochladen, aktivieren.

@@ -4,7 +4,7 @@ Tags: floorball, sport, spielplan, ergebnisse, tabelle
 Requires at least: 5.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.10.1
+Stable tag: 1.10.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,7 +55,7 @@ Datenschutz" in `README.md`.
 Dieses Plugin wird nicht über das offizielle WordPress-Plugin-Verzeichnis
 vertrieben. Installation direkt von GitHub:
 
-1. Auf der [GitHub-Seite des Projekts](https://github.com/jarse32/Saisonmanager-Wordpress-Plugin)
+1. Auf der [GitHub-Seite des Projekts](https://github.com/akasche32/Saisonmanager-Wordpress-Plugin)
    auf "Code" -> "Download ZIP" klicken.
 2. In WordPress: *Plugins -> Installieren -> Plugin hochladen*, die
    heruntergeladene ZIP-Datei auswählen, hochladen, aktivieren.
@@ -67,6 +67,10 @@ im `main`-Branch des Repositories eine neue Version veröffentlicht wird -
 Updates laufen dann wie bei jedem anderen Plugin über *Plugins -> Aktualisieren*.
 
 == Changelog ==
+
+= 1.10.2 =
+* Geändert: Updates kommen jetzt von der neuen GitHub-Adresse des Projekts
+  (akasche32 statt jarse32). Am Funktionsumfang ändert sich nichts
 
 = 1.10.1 =
 * Behoben: `team_id` zusammen mit `liga_id` (ohne `team`) mischte den
@@ -258,6 +262,10 @@ Updates laufen dann wie bei jedem anderen Plugin über *Plugins -> Aktualisieren
 * Vereinsübersicht (alle Teams eines Vereins)
 
 == Upgrade Notice ==
+
+= 1.10.2 =
+Bitte zeitnah aktualisieren, sonst keine Aktion nötig: Das Plugin holt Updates
+ab jetzt von der neuen GitHub-Adresse des Projekts.
 
 = 1.10.1 =
 Keine Aktion nötig. Fehlerbehebung: `[sm_naechstes_spiel liga_id="…" team_id="…"]`
